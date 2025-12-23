@@ -1,0 +1,24 @@
+{
+  "name": "nodejs-learn",
+  "version": "1.0.0",
+  "description": "this is study to learn nodejs",
+  "license": "ISC",
+  "author": "abhishek",
+  "type": "module",
+  "main": "text.js",
+  "scripts": {
+    "start": "npx nodemon ./src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "nodemon": "^3.1.11",
+    "tailwind": "^4.0.0"
+  },
+  "devDependencies": {
+    "boostrap": "^2.0.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "path": "^0.12.7"
+  }
+}

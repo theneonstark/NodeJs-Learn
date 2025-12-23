@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title><%= title %></title>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <%- include("particals/navbar") %> 
+
+    <!-- Main Dynamic Content -->
+    <div style="padding: 20px;">
+        <%- include(`pages/${page}`) %>
+    </div>
+
+    <!-- Footer -->
+    <%- include("partials/footer") %>
+
+</body>
+</html>
